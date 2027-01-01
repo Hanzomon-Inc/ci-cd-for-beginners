@@ -1,0 +1,13 @@
+# Setup guide: CI/CD for Beginners
+
+The files and commands for the video series **CI/CD for Beginners** by [NAOS](https://naos.tech), a brand of [Hanzomon Inc.](https://hanzomon.ai)
+
+You do not have to type along. Watching is enough.
+
+| Video | Guide |
+|---|---|
+| 1. How We Update a Shop Page by Hand | [video-01](video-01/README.md) |
+
+More guides come with the next videos.
+
+Everything here is for practice, on your own computer. Do not run these commands in a cluster that other people use.
